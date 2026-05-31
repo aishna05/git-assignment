@@ -1,2 +1,3 @@
 Name: Aishna Bhatia
 City: Indore
+Skills: Python, SQL
